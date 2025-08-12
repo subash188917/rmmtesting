@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "allowJs": true,
+    "checkJs": true,
+    "noEmit": true,
+    "moduleResolution": "node",
+    "target": "es2015",              // ✅ Enables modern JS features like Map iteration
+    "downlevelIteration": true       // ✅ Fixes the MapIterator error
+  },
+  "include": ["./**/*.js"],
+  "exclude": ["node_modules"]
+}
